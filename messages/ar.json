@@ -1,0 +1,48 @@
+{
+  "requestQuote": {
+    "title": "طلب عرض سعر",
+    "subtitle": "احصل على عرض سعر مخصص لمشروعك",
+    "form": {
+      "fullName": "الاسم الكامل",
+      "fullNamePlaceholder": "أدخل اسمك الكامل",
+      "phone": "رقم الجوال",
+      "phonePlaceholder": "05xxxxxxxx",
+      "email": "البريد الإلكتروني",
+      "emailPlaceholder": "email@example.com",
+      "projectType": "نوع المشروع",
+      "projectTypePlaceholder": "اختر نوع المشروع",
+      "budgetRange": "نطاق الميزانية",
+      "budgetRangePlaceholder": "حدد نطاق الميزانية",
+      "message": "الرسالة",
+      "messagePlaceholder": "كيف يمكننا مساعدتك؟",
+      "submit": "إرسال الرسالة",
+      "privacyNotice": "بإرسال هذا النموذج فإنك توافق على الاتصال بك من قبل فريقنا بخصوص مشروعك."
+    },
+    "projectTypes": {
+      "website": "موقع إلكتروني",
+      "mobileApp": "تطبيق جوال"
+    },
+    "features": {
+      "detailedQuote": {
+        "title": "عرض تفصيلي",
+        "description": "احصل على عرض شامل يوضح النطاق والمخرجات والجدول الزمني"
+      },
+      "quickResponse": {
+        "title": "استجابة سريعة",
+        "description": "رد عادة خلال 24 ساعة بعرض سعر مخصص"
+      },
+      "transparentPricing": {
+        "title": "تسعير شفاف",
+        "description": "تفصيل واضح للتكاليف بدون رسوم خفية أو مفاجآت"
+      },
+      "flexibleOptions": {
+        "title": "خيارات مرنة",
+        "description": "خيارات باقات متعددة تناسب ميزانيتك وأهدافك"
+      }
+    },
+    "toast": {
+      "success": "تم إرسال طلبك بنجاح! سنتواصل معك قريباً.",
+      "error": "حدث خطأ أثناء إرسال الطلب. يرجى المحاولة مرة أخرى."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "requestQuote": {
+    "title": "Request a Quote",
+    "subtitle": "Get a custom quote for your project",
+    "form": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Enter your full name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "05xxxxxxxx",
+      "email": "Email Address",
+      "emailPlaceholder": "email@example.com",
+      "projectType": "Project Type",
+      "projectTypePlaceholder": "Select project type",
+      "budgetRange": "Budget Range",
+      "budgetRangePlaceholder": "Specify your budget range",
+      "message": "Message",
+      "messagePlaceholder": "How can we help you?",
+      "submit": "Send Message",
+      "privacyNotice": "By submitting this form, you agree to be contacted by our team regarding your project."
+    },
+    "projectTypes": {
+      "website": "Website",
+      "mobileApp": "Mobile App"
+    },
+    "features": {
+      "detailedQuote": {
+        "title": "Detailed Quote",
+        "description": "Get a comprehensive quote outlining scope, deliverables, and timeline"
+      },
+      "quickResponse": {
+        "title": "Quick Response",
+        "description": "Usually respond within 24 hours with a customized quote"
+      },
+      "transparentPricing": {
+        "title": "Transparent Pricing",
+        "description": "Clear breakdown of costs with no hidden fees or surprises"
+      },
+      "flexibleOptions": {
+        "title": "Flexible Options",
+        "description": "Multiple package options to suit your budget and goals"
+      }
+    },
+    "toast": {
+      "success": "Your request has been sent successfully! We will contact you soon.",
+      "error": "An error occurred while sending your request. Please try again."
+    }
+  }
+}
